@@ -1,0 +1,7 @@
+test patients: 50
+left ventricle Dice: ED 0.950, ES 0.929
+masks in more than one piece: 1.0% before cleaning, 0.0% after
+ED/ES frame error: 1.05 frames with Fourier, 1.40 without
+EF with Fourier: mean absolute error 3.8 points, bias +0.7
+EF without Fourier: mean absolute error 4.1 points, bias +1.7
+EF of our Simpson on expert masks: mean absolute error 1.1 points, bias +0.1
